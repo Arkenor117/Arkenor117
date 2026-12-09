@@ -2,8 +2,6 @@
 
 Developer focused on **Software Engineering** and **Full Stack Development**. I build web applications, automation tools, and scalable backend systems.
 
-Building software through **[Plexor](https://plexor.onrender.com)**.
-
 ---
 
 <h2 align="center"><code>Tech Stack</code></h2>
@@ -30,7 +28,7 @@ Building software through **[Plexor](https://plexor.onrender.com)**.
 
 ### Currently
 
-- Building and scaling **Plexor**
+- Building full stack web applications and automation tools
 - Learning software architecture & system design
 - Exploring AI integration in web applications
 
@@ -38,22 +36,18 @@ Building software through **[Plexor](https://plexor.onrender.com)**.
 
 ### Featured Projects
 
-- [Plexor](https://github.com/Plexor14pro/plexor-v5) — Automation platform for small businesses.
-- [YouTube Downloader](https://github.com/Plexor14pro/youtube-downloader) — Desktop app to download videos.
+- [YouTube Downloader](https://github.com/Arkenor117/youtube-downloader) — Desktop app to download videos.
 
 ---
 
 ### Connect
 
 <p align="center">
-  <a href="https://github.com/Plexor14pro">
+  <a href="https://github.com/Arkenor117">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:jesusdavidgarcia019@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://plexor.onrender.com">
-    <img src="https://img.shields.io/badge/Website-7c3aed?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/>
   </a>
 </p>
 
