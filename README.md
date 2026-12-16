@@ -86,7 +86,7 @@ Every project starts in the dark. I don't wait for the light, I build it from th
 started_from_zero = True
 level += 1  # every single day
 shadows = ["projects", "tools", "bots"]
-print("ARISE.")
+print("LEVEL UP IN PROGRESS")
 ```
 
 </details>

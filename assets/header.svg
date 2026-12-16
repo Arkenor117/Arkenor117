@@ -129,7 +129,7 @@
   </g>
 
   <g class="fade4">
-    <text x="70" y="350" class="mono" font-size="15" font-weight="700" fill="#b388ff" letter-spacing="3" filter="url(#glow)">[ LEVEL UP IN PROGRESS ]</text>
+    <text x="70" y="350" class="mono" font-size="15" font-weight="700" fill="#9a7fd1" letter-spacing="3">[ LEVEL UP IN PROGRESS ]</text>
   </g>
 
   <!-- frame -->
