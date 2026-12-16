@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="ARISE — Arkenor117, Shadow Developer" width="100%"/>
+  <img src="./assets/header.svg" alt="ARISE — Arkenor117, Software Developer" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CLASS-Shadow_Developer-7b2cbf?style=for-the-badge&labelColor=0c0a14"/>
+  <img src="https://img.shields.io/badge/CLASS-Software_Developer-7b2cbf?style=for-the-badge&labelColor=0c0a14"/>
   <img src="https://img.shields.io/badge/RANK-S-b388ff?style=for-the-badge&labelColor=0c0a14"/>
   <img src="https://komarev.com/ghpvc/?username=Arkenor117&label=HUNTERS%20ENCOUNTERED&color=7b2cbf&style=for-the-badge" alt="profile views"/>
 </p>
