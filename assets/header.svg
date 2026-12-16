@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <radialGradient id="aura" cx="78%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="#7b2cbf" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#4a148c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0a0a0f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07060b"/>
+      <stop offset="100%" stop-color="#130f1f"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0d7ff"/>
+      <stop offset="100%" stop-color="#b388ff"/>
+    </linearGradient>
+    <linearGradient id="smoke" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#7b2cbf" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7b2cbf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="10"/></filter>
+    <style>
+      .mono { font-family: 'Consolas','Courier New',monospace; }
+      .sans { font-family: 'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+      .fade1 { opacity: 0; animation: in 0.8s ease forwards 0.2s; }
+      .fade2 { opacity: 0; animation: in 0.8s ease forwards 0.9s; }
+      .fade3 { opacity: 0; animation: in 0.8s ease forwards 1.6s; }
+      .fade4 { opacity: 0; animation: in 0.8s ease forwards 2.3s; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .eyes { animation: blink 4s ease-in-out infinite; }
+      .rise { animation: rise 6s linear infinite; }
+      .rise2 { animation: rise 7s linear infinite 2s; }
+      .rise3 { animation: rise 5s linear infinite 1s; }
+      @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes pulse { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes blink { 0%,92%,100% { opacity: 1; } 95% { opacity: 0.2; } }
+      @keyframes rise { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 0.9; } 100% { transform: translateY(-260px); opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- grid -->
+  <g stroke="#b388ff" stroke-opacity="0.05">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200"/>
+    <path d="M150 0V400M300 0V400M450 0V400M600 0V400M750 0V400M900 0V400M1050 0V400"/>
+  </g>
+
+  <!-- aura -->
+  <rect width="1200" height="400" fill="url(#aura)" class="pulse"/>
+
+  <!-- magic circle behind the figure -->
+  <g transform="translate(930 230)" fill="none" stroke="#b388ff" opacity="0.35">
+    <circle r="150" stroke-width="1.5"/>
+    <circle r="128" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle r="100" stroke-width="1"/>
+    <polygon points="0,-150 130,75 -130,75" stroke-width="1"/>
+    <polygon points="0,150 130,-75 -130,-75" stroke-width="1"/>
+  </g>
+
+  <!-- smoke tendrils -->
+  <g fill="url(#smoke)" filter="url(#blur)">
+    <ellipse cx="840" cy="400" rx="40" ry="120" class="rise"/>
+    <ellipse cx="1020" cy="400" rx="35" ry="110" class="rise2"/>
+    <ellipse cx="930" cy="420" rx="60" ry="90" class="rise3"/>
+  </g>
+
+  <!-- particles -->
+  <g fill="#b388ff">
+    <circle cx="820" cy="380" r="2" class="rise"/>
+    <circle cx="870" cy="390" r="1.5" class="rise2"/>
+    <circle cx="990" cy="385" r="2" class="rise3"/>
+    <circle cx="1060" cy="395" r="1.5" class="rise"/>
+    <circle cx="760" cy="395" r="1.5" class="rise3"/>
+    <circle cx="1110" cy="390" r="2" class="rise2"/>
+  </g>
+
+  <!-- hooded hunter silhouette, original design -->
+  <g fill="#050408">
+    <!-- coat -->
+    <path d="M930 120
+             C 895 120 875 150 872 185
+             C 840 200 815 225 800 260
+             L 770 400 L 1090 400 L 1060 260
+             C 1045 225 1020 200 988 185
+             C 985 150 965 120 930 120 Z"/>
+    <!-- collar / fur trim -->
+    <path d="M860 205 C 880 230 905 245 930 248 C 955 245 980 230 1000 205
+             C 990 240 965 262 930 266 C 895 262 870 240 860 205 Z" fill="#0d0a16"/>
+    <!-- coat split -->
+    <path d="M928 266 L 918 400 L 942 400 L 932 266 Z" fill="#120d1e"/>
+  </g>
+  <!-- rim light on silhouette -->
+  <path d="M930 120 C 895 120 875 150 872 185 C 840 200 815 225 800 260 L 770 400"
+        fill="none" stroke="#b388ff" stroke-width="2" opacity="0.7" filter="url(#glow)"/>
+  <path d="M930 120 C 965 120 985 150 988 185 C 1020 200 1045 225 1060 260 L 1090 400"
+        fill="none" stroke="#7b2cbf" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
+
+  <!-- glowing eyes -->
+  <g class="eyes" filter="url(#glow)">
+    <path d="M905 178 L 922 174 L 920 180 Z" fill="#d1b3ff"/>
+    <path d="M955 178 L 938 174 L 940 180 Z" fill="#d1b3ff"/>
+  </g>
+
+  <!-- text block -->
+  <g class="fade1">
+    <rect x="70" y="70" width="370" height="34" rx="4" fill="#130f1f" stroke="#b388ff" stroke-opacity="0.6"/>
+    <text x="86" y="93" class="mono" font-size="15" fill="#b388ff">[ SYSTEM ]  A new player has awakened.</text>
+  </g>
+
+  <g class="fade2">
+    <text x="68" y="195" class="sans" font-size="78" font-weight="800" fill="url(#title)" letter-spacing="2" filter="url(#glow)">ARKENOR117</text>
+  </g>
+
+  <g class="fade3">
+    <rect x="70" y="222" width="70" height="3" fill="#7b2cbf"/>
+    <text x="70" y="262" class="sans" font-size="24" fill="#e0d7ff">Jesus  ·  Shadow Developer</text>
+    <text x="70" y="294" class="mono" font-size="16" fill="#8f86a8">Full Stack · Automation · Security Tools</text>
+  </g>
+
+  <g class="fade4">
+    <text x="70" y="350" class="mono" font-size="20" font-weight="700" fill="#b388ff" letter-spacing="8" filter="url(#glow)">ARISE.</text>
+  </g>
+
+  <!-- frame -->
+  <rect x="1" y="1" width="1198" height="398" fill="none" stroke="#7b2cbf" stroke-opacity="0.5" stroke-width="2"/>
+</svg>
