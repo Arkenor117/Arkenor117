@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="ARISE — Arkenor117, Software Developer" width="100%"/>
+  <img src="./assets/header.svg" alt="Arkenor117, Software Developer" width="100%"/>
 </p>
 
 <p align="center">
