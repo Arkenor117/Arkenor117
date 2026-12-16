@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/CLASS-Software_Developer-7b2cbf?style=for-the-badge&labelColor=0c0a14"/>
   <img src="https://img.shields.io/badge/RANK-S-b388ff?style=for-the-badge&labelColor=0c0a14"/>
-  <img src="https://komarev.com/ghpvc/?username=Arkenor117&label=HUNTERS%20ENCOUNTERED&color=7b2cbf&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Arkenor117&label=PROFILE%20VIEWS&color=7b2cbf&style=for-the-badge" alt="profile views"/>
 </p>
 
 <p align="center">
@@ -77,13 +77,13 @@
 </p>
 
 <details>
-<summary><b>▸ Why the Shadow Monarch?</b></summary>
+<summary><b>Why the Shadow Monarch?</b></summary>
 <br/>
 
 Every project starts in the dark. I don't wait for the light, I build it from the shadows.
 
 ```python
-weakest_hunter = True
+started_from_zero = True
 level += 1  # every single day
 shadows = ["projects", "tools", "bots"]
 print("ARISE.")
@@ -95,15 +95,10 @@ print("ARISE.")
   <img src="./assets/divider.svg" width="100%"/>
 </p>
 
-<h3 align="center"><code>⟡ CONTACT THE HUNTER ⟡</code></h3>
+<h3 align="center"><code>⟡ CONTACT THE DEVELOPER ⟡</code></h3>
 
 <p align="center">
-  <a href="https://github.com/Arkenor117">
-    <img src="https://img.shields.io/badge/GitHub-0c0a14?style=for-the-badge&logo=github&logoColor=b388ff" alt="GitHub"/>
-  </a>
-  <a href="mailto:jesusdavidgarcia019@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0c0a14?style=for-the-badge&logo=gmail&logoColor=b388ff" alt="Gmail"/>
-  </a>
+  <a href="https://github.com/Arkenor117"><img src="https://img.shields.io/badge/GitHub-0c0a14?style=for-the-badge&logo=github&logoColor=b388ff" alt="GitHub"/></a> <a href="mailto:jesusdavidgarcia019@gmail.com"><img src="https://img.shields.io/badge/Gmail-0c0a14?style=for-the-badge&logo=gmail&logoColor=b388ff" alt="Gmail"/></a>
 </p>
 
 <p align="center">
