@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#1a1030"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a6ff"/>
+      <stop offset="60%" stop-color="#7b2cbf"/>
+      <stop offset="100%" stop-color="#7b2cbf" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'Consolas','Courier New',monospace; }
+      .sans { font-family: 'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+      .e { animation: e 2.5s ease-in-out infinite; }
+      .e2 { animation: e 2.5s ease-in-out infinite 0.8s; }
+      .e3 { animation: e 2.5s ease-in-out infinite 1.6s; }
+      @keyframes e { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <circle cx="600" cy="120" r="120" fill="url(#moon)" opacity="0.55"/>
+
+  <!-- army of shadow soldiers, simple silhouettes -->
+  <g fill="#050408">
+    <path d="M0 260 L0 225 Q 60 210 120 225 L 1080 225 Q 1140 210 1200 225 L1200 260 Z"/>
+    <!-- back row small -->
+    <g opacity="0.75">
+      <path d="M180 225 l8 -40 q7 -14 14 0 l8 40 z"/><circle cx="195" cy="178" r="8"/>
+      <path d="M260 225 l8 -44 q7 -14 14 0 l8 44 z"/><circle cx="275" cy="174" r="8"/>
+      <path d="M900 225 l8 -44 q7 -14 14 0 l8 44 z"/><circle cx="915" cy="174" r="8"/>
+      <path d="M980 225 l8 -40 q7 -14 14 0 l8 40 z"/><circle cx="995" cy="178" r="8"/>
+      <path d="M340 225 l8 -50 q7 -14 14 0 l8 50 z"/><circle cx="355" cy="168" r="9"/>
+      <path d="M820 225 l8 -50 q7 -14 14 0 l8 50 z"/><circle cx="835" cy="168" r="9"/>
+    </g>
+    <!-- front row -->
+    <path d="M410 230 l14 -70 q14 -22 28 0 l14 70 z"/><circle cx="438" cy="148" r="13"/>
+    <path d="M740 230 l14 -70 q14 -22 28 0 l14 70 z"/><circle cx="768" cy="148" r="13"/>
+    <!-- knight with horns -->
+    <path d="M490 235 l18 -92 q18 -28 36 0 l18 92 z"/><circle cx="526" cy="128" r="17"/>
+    <path d="M512 118 l-10 -22 l16 14 z M540 118 l10 -22 l-16 14 z"/>
+    <path d="M660 235 l18 -92 q18 -28 36 0 l18 92 z"/><circle cx="696" cy="128" r="17"/>
+    <!-- center commander -->
+    <path d="M560 245 l24 -118 q16 -24 32 0 l24 118 z"/><circle cx="600" cy="104" r="20"/>
+    <path d="M580 96 q20 -30 40 0 q-20 -14 -40 0 z"/>
+  </g>
+
+  <!-- eyes -->
+  <g fill="#c9a6ff" filter="url(#glow)">
+    <g class="e"><rect x="592" y="102" width="6" height="2"/><rect x="603" y="102" width="6" height="2"/></g>
+    <g class="e2"><rect x="519" y="126" width="5" height="2"/><rect x="528" y="126" width="5" height="2"/><rect x="689" y="126" width="5" height="2"/><rect x="698" y="126" width="5" height="2"/></g>
+    <g class="e3"><rect x="432" y="146" width="4" height="2"/><rect x="440" y="146" width="4" height="2"/><rect x="762" y="146" width="4" height="2"/><rect x="770" y="146" width="4" height="2"/></g>
+    <g class="e"><rect x="351" y="167" width="3" height="1.5"/><rect x="357" y="167" width="3" height="1.5"/><rect x="831" y="167" width="3" height="1.5"/><rect x="837" y="167" width="3" height="1.5"/></g>
+  </g>
+
+  <text x="60" y="70" class="sans" font-size="40" font-weight="800" fill="#e0d7ff" letter-spacing="2">SHADOW ARMY</text>
+  <text x="62" y="100" class="mono" font-size="15" fill="#b388ff">Extracted projects  ·  ready to be summoned</text>
+  <text x="1140" y="70" text-anchor="end" class="mono" font-size="15" fill="#8f86a8">[ 03 SHADOWS ]</text>
+
+  <rect x="1" y="1" width="1198" height="258" fill="none" stroke="#7b2cbf" stroke-opacity="0.5" stroke-width="2"/>
+</svg>
